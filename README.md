@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-There is beauty in letting go.
-在放下之中亦有美感。
+The quiet of late autumn heals loud days.
+深秋的安静，能治愈喧闹的日子。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/b50a3a7ef14a08d27eefde165c4ce7f8.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/989721139f667c6ba9c452b804dfb5a8.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
