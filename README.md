@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-The last leaves fall, making room for the coming snow.
-最后的叶子落尽，为将至的雪腾出地方。
+December begins, and the year softens into white.
+十二月开始，一年渐渐变白变软。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/db5cc629b5b99594fef8ca7c339be251.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/b28bff0a7ca3a1778c4ac4fdc4e4a194.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
