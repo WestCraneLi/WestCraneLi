@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-December begins, and the year softens into white.
-十二月开始，一年渐渐变白变软。
+A long coat carries more courage than it looks.
+一件长大衣，藏着比看起来更多的勇气。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/b28bff0a7ca3a1778c4ac4fdc4e4a194.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/c081280cabefaf0820e7d30258d7e014.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
