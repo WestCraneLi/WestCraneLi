@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-A long coat carries more courage than it looks.
-一件长大衣，藏着比看起来更多的勇气。
+The shortest days still hold the longest stars.
+白昼最短的日子，星子却亮得最久。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/c081280cabefaf0820e7d30258d7e014.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/322922ea29fce468d0b86ad87583599f.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
