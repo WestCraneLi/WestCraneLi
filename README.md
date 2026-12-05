@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-The shortest days still hold the longest stars.
-白昼最短的日子，星子却亮得最久。
+I am not afraid of storms, for I am learning how to sail my ship.
+我不怕风暴，因为我正在学习驾驭我的船。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/322922ea29fce468d0b86ad87583599f.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/de211d9de95db2b46fdacb150fbdc2b1.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
