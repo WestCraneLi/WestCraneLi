@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-I am not afraid of storms, for I am learning how to sail my ship.
-我不怕风暴，因为我正在学习驾驭我的船。
+Winter nights are just days wearing softer light.
+冬夜，不过是换上柔光的白天。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/de211d9de95db2b46fdacb150fbdc2b1.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/fd03a4b6ec5a38aab5e8e09a8d550790.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
