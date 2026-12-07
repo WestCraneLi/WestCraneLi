@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-Winter nights are just days wearing softer light.
-冬夜，不过是换上柔光的白天。
+Heavy snow arrives, and the world turns one page whiter.
+大雪到来，世界翻过更白的一页。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/fd03a4b6ec5a38aab5e8e09a8d550790.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/3d28a6e1162c0c9e8ae3e33ef5fc3c8e.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
