@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-Heavy snow arrives, and the world turns one page whiter.
-大雪到来，世界翻过更白的一页。
+Your breath in the cold proves you are trying.
+寒风里的白气，是你努力过的证明。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/3d28a6e1162c0c9e8ae3e33ef5fc3c8e.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/1398d88bdce3cdd44cbee86db8497ae9.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
