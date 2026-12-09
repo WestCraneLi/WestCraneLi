@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-Your breath in the cold proves you are trying.
-寒风里的白气，是你努力过的证明。
+A simple bowl of dumplings can beat any feast.
+一碗简单的饺子，胜过任何盛宴。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/1398d88bdce3cdd44cbee86db8497ae9.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/305637c26dafce056936ae9de803bded.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
