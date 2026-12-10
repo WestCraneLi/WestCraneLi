@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-A simple bowl of dumplings can beat any feast.
-一碗简单的饺子，胜过任何盛宴。
+It is only with the heart that one can see rightly.
+只有用心，才能看得清楚。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/305637c26dafce056936ae9de803bded.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/651c4f5e583d84b33465253bb534982d.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
