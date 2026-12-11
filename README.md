@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-It is only with the heart that one can see rightly.
-只有用心，才能看得清楚。
+Even if ordinary and clumsy, not giving up is itself a shining point.
+即使平凡笨拙，不放弃本身就是闪光点。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/651c4f5e583d84b33465253bb534982d.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/7a17088dfe4c27a8e781fb8e40e5fd26.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
