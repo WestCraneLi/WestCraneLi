@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-Every road offers its own unique scenery, and every person is a singular existence.
-每一条路都是独特的风景，每一个人都是唯一的存在。
+Streetlights come on early, like patient friends.
+路灯亮得早了，像耐心的朋友。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/91cdab5a0c1541247440ae7899a0afc5.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/8d35a40ae9e30695b598693d7e27da89.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
