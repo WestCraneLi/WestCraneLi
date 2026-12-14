@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-Streetlights come on early, like patient friends.
-路灯亮得早了，像耐心的朋友。
+Ice on the river is just water practicing patience.
+河面的冰，是水在练习耐心。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/8d35a40ae9e30695b598693d7e27da89.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/a7c4d82d4c141a5ead91664c0598c61c.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
