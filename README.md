@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-Ice on the river is just water practicing patience.
-河面的冰，是水在练习耐心。
+Winter light turns an ordinary walk into gold.
+冬日的光，把平常的散步镀成金色。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/a7c4d82d4c141a5ead91664c0598c61c.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/c6fa236925885915d826fee71204886f.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
