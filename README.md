@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-Winter light turns an ordinary walk into gold.
-冬日的光，把平常的散步镀成金色。
+The warmest hats are the ones knitted by hand.
+最暖的帽子，是亲手织的那顶。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/c6fa236925885915d826fee71204886f.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/f67dbee368b81cd84e0fb434e49424e0.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
