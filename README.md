@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-The warmest hats are the ones knitted by hand.
-最暖的帽子，是亲手织的那顶。
+Cold hands, warm tea, and a plan for tomorrow.
+手是凉的，茶是热的，明天有着落。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/f67dbee368b81cd84e0fb434e49424e0.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/45dcb748a28e1a71ea47a5b76e94d2eb.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
