@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-Cold hands, warm tea, and a plan for tomorrow.
-手是凉的，茶是热的，明天有着落。
+Even frozen rivers remember which way to run.
+封冻的河，也记得自己奔流的方向。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/45dcb748a28e1a71ea47a5b76e94d2eb.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/9d1dd20280164ec744a9b903bfe0c90e.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
