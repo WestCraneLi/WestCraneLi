@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-Even frozen rivers remember which way to run.
-封冻的河，也记得自己奔流的方向。
+Count the streetlights, and feel less alone.
+数一数路灯，就没那么孤单。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/9d1dd20280164ec744a9b903bfe0c90e.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/ff4e7b93f90d51dafa2d35b0ece24168.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
