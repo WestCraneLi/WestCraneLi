@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-Count the streetlights, and feel less alone.
-数一数路灯，就没那么孤单。
+The longest night of the year is already turning.
+一年中最长的夜，已经开始转向白天。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/ff4e7b93f90d51dafa2d35b0ece24168.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/16c14c3c729cebcf8a3d79ccd1fca38e.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
