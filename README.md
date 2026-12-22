@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-The longest night of the year is already turning.
-一年中最长的夜，已经开始转向白天。
+Winter solstice: the longest night rolls out the returning light.
+冬至：最长的夜，铺好了光的归途。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/16c14c3c729cebcf8a3d79ccd1fca38e.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/dc5aa83624b550902cd1f653bc9e7905.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
