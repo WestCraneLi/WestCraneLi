@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-Winter solstice: the longest night rolls out the returning light.
-冬至：最长的夜，铺好了光的归途。
+Dumplings in the pot, and the year feels held.
+锅里的饺子翻滚，一年被稳稳接住。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/dc5aa83624b550902cd1f653bc9e7905.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/2abb06c99232c107e81406896952c354.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
