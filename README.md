@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-Dumplings in the pot, and the year feels held.
-锅里的饺子翻滚，一年被稳稳接住。
+We read to know we are not alone.
+我们阅读，是为了知道自己并不孤独。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/2abb06c99232c107e81406896952c354.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/4d9f01524255cfe279cff590bbf2e874.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
