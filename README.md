@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-We read to know we are not alone.
-我们阅读，是为了知道自己并不孤独。
+May you gather the courage to greet the new sun.
+愿你攒足勇气，迎接新的太阳。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/4d9f01524255cfe279cff590bbf2e874.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/daa51e77db70a2999efe0647978c4fe9.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
