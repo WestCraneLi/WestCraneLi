@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-Open the curtains; the winter sun kept its promise.
-拉开窗帘，冬日的太阳守约而至。
+The year is packing its bags, slowly and kindly.
+一年正在收拾行囊，缓慢而温柔。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/a65c852e55ddf91d186211014f1a8a11.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/879b48f5a12593cd653cce49094721b4.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
