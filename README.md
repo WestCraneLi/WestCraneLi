@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-The year is packing its bags, slowly and kindly.
-一年正在收拾行囊，缓慢而温柔。
+Old calendars are stories waiting to be told again.
+旧日历，是等着被再讲一遍的故事。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/879b48f5a12593cd653cce49094721b4.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/5ede707dbd919fac7f76570091d81c7d.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
