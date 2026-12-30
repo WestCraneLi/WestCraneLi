@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-Old calendars are stories waiting to be told again.
-旧日历，是等着被再讲一遍的故事。
+Tomorrow is a blank page with better weather.
+明天是一张空白页，天气会更好。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/5ede707dbd919fac7f76570091d81c7d.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/60a19f7218749a2a3355909eef49ba93.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
