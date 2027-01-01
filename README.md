@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-Whatever happens tomorrow, we have had today.
-无论明天如何，我们已经拥有了今天。
+Cheers! The new year just unlocked.
+干杯！新的一年刚刚解锁。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/b1a4bcbd4a7d55a49758af9f9458d01d.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/b28bff0a7ca3a1778c4ac4fdc4e4a194.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
