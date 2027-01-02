@@ -2,10 +2,10 @@
 <h3>🕡Daily Sentence</h3>
 
 <blockquote>
-Cheers! The new year just unlocked.
-干杯！新的一年刚刚解锁。
+January light is thin, but it is honest.
+一月的光很薄，却很诚实。
 </blockquote>
-<img src=https://staticedu-wps-cache.iciba.com/image/b28bff0a7ca3a1778c4ac4fdc4e4a194.png alt="img" />
+<img src=https://staticedu-wps-cache.iciba.com/image/38e7b80fd3f1e6756a584bb0d3cc0503.png alt="img" />
 
 <h3>
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="手势" />
